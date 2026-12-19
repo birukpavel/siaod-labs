@@ -16,6 +16,7 @@
 | 5 | Бинарное дерево поиска | [ЛР 5](lab05/README.md) | `make lab05` |
 | 6 | Линейный, бинарный и интерполяционный поиск | [ЛР 6](lab06/README.md) | `make lab06` |
 | 7 | Поиск подстрок | [ЛР 7](lab07/README.md) | `make lab07` |
+| 8 | Хеш-таблица с цепочками | [ЛР 8](lab08/README.md) | `make lab08` |
 
 ## Подготовка окружения
 
@@ -37,6 +38,7 @@ FOS="../data-structures-and-algorithms"
 make data FOS="$FOS" SET=arrays
 make data FOS="$FOS" SET=ops
 make data FOS="$FOS" SET=texts
+make data FOS="$FOS" SET=pairs
 make lint
 ```
 

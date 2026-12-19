@@ -4,6 +4,8 @@
   "base_seed": 30,
   "sets": [
     "arrays",
+    "ops",
+    "pairs",
     "texts"
   ],
   "files": [
@@ -27,6 +29,10 @@
     "arrays_sorted_100000.txt",
     "arrays_sorted_3000.txt",
     "arrays_sorted_30000.txt",
+    "ops_append_sizes.txt",
+    "ops_deque.txt",
+    "ops_stack.txt",
+    "pairs_keys.txt",
     "patterns.txt",
     "texts_natural.txt",
     "texts_small_alphabet.txt"
