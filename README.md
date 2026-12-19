@@ -13,6 +13,7 @@
 | 2 | Рекурсия, динамический массив, стек и дек | [ЛР 2](lab02/README.md) | `make lab02` |
 | 3 | Простые сортировки и QuickSort | [ЛР 3](lab03/README.md) | `make lab03` |
 | 4 | MergeSort, CountingSort, RadixSort и HeapSort | [ЛР 4](lab04/README.md) | `make lab04` |
+| 5 | Бинарное дерево поиска | [ЛР 5](lab05/README.md) | `make lab05` |
 
 ## Подготовка окружения
 
