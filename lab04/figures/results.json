@@ -1,0 +1,335 @@
+{
+  "variant": 2,
+  "seed": 32,
+  "repeats": 5,
+  "python": "3.12.13",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "max_counting_buckets": 1000001,
+  "results": [
+    {
+      "n": 1000,
+      "distribution": "random_wide",
+      "bucket_count": 999113087,
+      "median_seconds": {
+        "MergeSort": 0.0012787089799530804,
+        "CountingSort": null,
+        "RadixSort LSD": 0.0019317079859320074,
+        "HeapSort": 0.0015696249902248383,
+        "QuickSort (ЛР 3)": 0.0013512079895008355,
+        "sorted()": 5.745899397879839e-05
+      }
+    },
+    {
+      "n": 1000,
+      "distribution": "random_small",
+      "bucket_count": 101,
+      "median_seconds": {
+        "MergeSort": 0.0012449589848984033,
+        "CountingSort": 0.00020637499983422458,
+        "RadixSort LSD": 0.000637416000245139,
+        "HeapSort": 0.0015394589863717556,
+        "QuickSort (ЛР 3)": 0.0007542500097770244,
+        "sorted()": 4.137499490752816e-05
+      }
+    },
+    {
+      "n": 1000,
+      "distribution": "sorted",
+      "bucket_count": 1000,
+      "median_seconds": {
+        "MergeSort": 0.0008670419920235872,
+        "CountingSort": 0.0002579999854788184,
+        "RadixSort LSD": 0.0006685830012429506,
+        "HeapSort": 0.0016227499872911721,
+        "QuickSort (ЛР 3)": 0.0012672090088017285,
+        "sorted()": 3.7080026231706142e-06
+      }
+    },
+    {
+      "n": 1000,
+      "distribution": "reversed",
+      "bucket_count": 1000,
+      "median_seconds": {
+        "MergeSort": 0.0008652909891679883,
+        "CountingSort": 0.00025745798484422266,
+        "RadixSort LSD": 0.0006669999856967479,
+        "HeapSort": 0.0014412089949473739,
+        "QuickSort (ЛР 3)": 0.0012600419868249446,
+        "sorted()": 3.6669953260570765e-06
+      }
+    },
+    {
+      "n": 1000,
+      "distribution": "almost_sorted",
+      "bucket_count": 1000,
+      "median_seconds": {
+        "MergeSort": 0.0010049169941339642,
+        "CountingSort": 0.00027658301405608654,
+        "RadixSort LSD": 0.0006653750024270266,
+        "HeapSort": 0.0016081669891718775,
+        "QuickSort (ЛР 3)": 0.0012572079722303897,
+        "sorted()": 1.3125012628734112e-05
+      }
+    },
+    {
+      "n": 3000,
+      "distribution": "random_wide",
+      "bucket_count": 999136099,
+      "median_seconds": {
+        "MergeSort": 0.004496250010561198,
+        "CountingSort": null,
+        "RadixSort LSD": 0.005815750017063692,
+        "HeapSort": 0.005697792017599568,
+        "QuickSort (ЛР 3)": 0.00460195800405927,
+        "sorted()": 0.00013733297237195075
+      }
+    },
+    {
+      "n": 3000,
+      "distribution": "random_small",
+      "bucket_count": 101,
+      "median_seconds": {
+        "MergeSort": 0.004253082996001467,
+        "CountingSort": 0.0006032920209690928,
+        "RadixSort LSD": 0.0019214169878978282,
+        "HeapSort": 0.005570334004005417,
+        "QuickSort (ЛР 3)": 0.0021042500156909227,
+        "sorted()": 0.00013541601947508752
+      }
+    },
+    {
+      "n": 3000,
+      "distribution": "sorted",
+      "bucket_count": 3000,
+      "median_seconds": {
+        "MergeSort": 0.0028685420111287385,
+        "CountingSort": 0.0008005420095287263,
+        "RadixSort LSD": 0.0026230840012431145,
+        "HeapSort": 0.005905875004827976,
+        "QuickSort (ЛР 3)": 0.0043380840215831995,
+        "sorted()": 1.404198701493442e-05
+      }
+    },
+    {
+      "n": 3000,
+      "distribution": "reversed",
+      "bucket_count": 3000,
+      "median_seconds": {
+        "MergeSort": 0.002982209000037983,
+        "CountingSort": 0.0007975420157890767,
+        "RadixSort LSD": 0.0026150000048801303,
+        "HeapSort": 0.005699500004993752,
+        "QuickSort (ЛР 3)": 0.004501249990426004,
+        "sorted()": 1.3958982890471816e-05
+      }
+    },
+    {
+      "n": 3000,
+      "distribution": "almost_sorted",
+      "bucket_count": 3000,
+      "median_seconds": {
+        "MergeSort": 0.003627290978329256,
+        "CountingSort": 0.0008099999977275729,
+        "RadixSort LSD": 0.0027047500188928097,
+        "HeapSort": 0.006122500024503097,
+        "QuickSort (ЛР 3)": 0.004296957980841398,
+        "sorted()": 3.679198562167585e-05
+      }
+    },
+    {
+      "n": 10000,
+      "distribution": "random_wide",
+      "bucket_count": 999821912,
+      "median_seconds": {
+        "MergeSort": 0.017078875011065975,
+        "CountingSort": null,
+        "RadixSort LSD": 0.01970566701493226,
+        "HeapSort": 0.023586750001413748,
+        "QuickSort (ЛР 3)": 0.016829583008075133,
+        "sorted()": 0.0007992500031832606
+      }
+    },
+    {
+      "n": 10000,
+      "distribution": "random_small",
+      "bucket_count": 101,
+      "median_seconds": {
+        "MergeSort": 0.016272959008347243,
+        "CountingSort": 0.0019789579964708537,
+        "RadixSort LSD": 0.0063230840023607016,
+        "HeapSort": 0.021934083983069286,
+        "QuickSort (ЛР 3)": 0.0068174999905750155,
+        "sorted()": 0.0005935840017627925
+      }
+    },
+    {
+      "n": 10000,
+      "distribution": "sorted",
+      "bucket_count": 10000,
+      "median_seconds": {
+        "MergeSort": 0.010571165999863297,
+        "CountingSort": 0.002683791011804715,
+        "RadixSort LSD": 0.00886695901863277,
+        "HeapSort": 0.02360270801000297,
+        "QuickSort (ЛР 3)": 0.016672541009029374,
+        "sorted()": 5.258299643173814e-05
+      }
+    },
+    {
+      "n": 10000,
+      "distribution": "reversed",
+      "bucket_count": 10000,
+      "median_seconds": {
+        "MergeSort": 0.011100083007477224,
+        "CountingSort": 0.002667749999091029,
+        "RadixSort LSD": 0.008832249994156882,
+        "HeapSort": 0.021441874996526167,
+        "QuickSort (ЛР 3)": 0.01621050000539981,
+        "sorted()": 5.204201443120837e-05
+      }
+    },
+    {
+      "n": 10000,
+      "distribution": "almost_sorted",
+      "bucket_count": 10000,
+      "median_seconds": {
+        "MergeSort": 0.013795999984722584,
+        "CountingSort": 0.00269895899691619,
+        "RadixSort LSD": 0.00899591701454483,
+        "HeapSort": 0.023742874996969476,
+        "QuickSort (ЛР 3)": 0.016071791003923863,
+        "sorted()": 0.00013775000115856528
+      }
+    },
+    {
+      "n": 30000,
+      "distribution": "random_wide",
+      "bucket_count": 999969805,
+      "median_seconds": {
+        "MergeSort": 0.057624207984190434,
+        "CountingSort": null,
+        "RadixSort LSD": 0.06060858300770633,
+        "HeapSort": 0.08138216598308645,
+        "QuickSort (ЛР 3)": 0.06150995797361247,
+        "sorted()": 0.0033897910034283996
+      }
+    },
+    {
+      "n": 30000,
+      "distribution": "random_small",
+      "bucket_count": 101,
+      "median_seconds": {
+        "MergeSort": 0.05355883401352912,
+        "CountingSort": 0.006147749983938411,
+        "RadixSort LSD": 0.019654916977742687,
+        "HeapSort": 0.07514033297775313,
+        "QuickSort (ЛР 3)": 0.017655415984336287,
+        "sorted()": 0.0023412910231854767
+      }
+    },
+    {
+      "n": 30000,
+      "distribution": "sorted",
+      "bucket_count": 30000,
+      "median_seconds": {
+        "MergeSort": 0.03448016699985601,
+        "CountingSort": 0.008029457996599376,
+        "RadixSort LSD": 0.033020167000358924,
+        "HeapSort": 0.07906620801077224,
+        "QuickSort (ЛР 3)": 0.055629791982937604,
+        "sorted()": 0.00015145799261517823
+      }
+    },
+    {
+      "n": 30000,
+      "distribution": "reversed",
+      "bucket_count": 30000,
+      "median_seconds": {
+        "MergeSort": 0.03511745799914934,
+        "CountingSort": 0.008071833988651633,
+        "RadixSort LSD": 0.03289062500698492,
+        "HeapSort": 0.0741486249899026,
+        "QuickSort (ЛР 3)": 0.055395708011928946,
+        "sorted()": 0.00016308299382217228
+      }
+    },
+    {
+      "n": 30000,
+      "distribution": "almost_sorted",
+      "bucket_count": 30000,
+      "median_seconds": {
+        "MergeSort": 0.04641445798915811,
+        "CountingSort": 0.008120166981825605,
+        "RadixSort LSD": 0.03464004100533202,
+        "HeapSort": 0.08139104099245742,
+        "QuickSort (ЛР 3)": 0.056042415992124006,
+        "sorted()": 0.0005260829930193722
+      }
+    },
+    {
+      "n": 100000,
+      "distribution": "random_wide",
+      "bucket_count": 999996054,
+      "median_seconds": {
+        "MergeSort": 0.2178152079868596,
+        "CountingSort": null,
+        "RadixSort LSD": 0.20272104101604782,
+        "HeapSort": 0.30334524999489076,
+        "QuickSort (ЛР 3)": 0.21610895899357274,
+        "sorted()": 0.01344458301900886
+      }
+    },
+    {
+      "n": 100000,
+      "distribution": "random_small",
+      "bucket_count": 101,
+      "median_seconds": {
+        "MergeSort": 0.1965922499948647,
+        "CountingSort": 0.02055312501033768,
+        "RadixSort LSD": 0.06362579198321328,
+        "HeapSort": 0.28452429198659956,
+        "QuickSort (ЛР 3)": 0.05977037499542348,
+        "sorted()": 0.008206249971408397
+      }
+    },
+    {
+      "n": 100000,
+      "distribution": "sorted",
+      "bucket_count": 100000,
+      "median_seconds": {
+        "MergeSort": 0.12407358401105739,
+        "CountingSort": 0.026800749998074025,
+        "RadixSort LSD": 0.1125484159856569,
+        "HeapSort": 0.3065911669982597,
+        "QuickSort (ЛР 3)": 0.19427824998274446,
+        "sorted()": 0.0005327089747879654
+      }
+    },
+    {
+      "n": 100000,
+      "distribution": "reversed",
+      "bucket_count": 100000,
+      "median_seconds": {
+        "MergeSort": 0.1299715410277713,
+        "CountingSort": 0.02670916702481918,
+        "RadixSort LSD": 0.11033925000810996,
+        "HeapSort": 0.2787267910025548,
+        "QuickSort (ЛР 3)": 0.19578804200864397,
+        "sorted()": 0.0005724580259993672
+      }
+    },
+    {
+      "n": 100000,
+      "distribution": "almost_sorted",
+      "bucket_count": 100000,
+      "median_seconds": {
+        "MergeSort": 0.1739970409835223,
+        "CountingSort": 0.026917292008874938,
+        "RadixSort LSD": 0.11030133400345221,
+        "HeapSort": 0.29886512499069795,
+        "QuickSort (ЛР 3)": 0.20018195899319835,
+        "sorted()": 0.0018127090006601065
+      }
+    }
+  ]
+}
