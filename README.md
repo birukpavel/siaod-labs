@@ -14,6 +14,7 @@
 | 3 | Простые сортировки и QuickSort | [ЛР 3](lab03/README.md) | `make lab03` |
 | 4 | MergeSort, CountingSort, RadixSort и HeapSort | [ЛР 4](lab04/README.md) | `make lab04` |
 | 5 | Бинарное дерево поиска | [ЛР 5](lab05/README.md) | `make lab05` |
+| 6 | Линейный, бинарный и интерполяционный поиск | [ЛР 6](lab06/README.md) | `make lab06` |
 
 ## Подготовка окружения
 
