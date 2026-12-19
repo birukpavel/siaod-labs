@@ -5,7 +5,7 @@ PYTHON  := python3
 FOS ?= ../data-structures-and-algorithms
 SET ?= arrays
 
-.PHONY: help data lab01 lab02 lab03 lab04 lab05 lint
+.PHONY: help data lab01 lab02 lab03 lab04 lab05 lab06 lint
 
 help:
 	@echo "Вариант $(VARIANT), seed $$(( 30 + $(VARIANT) ))"
@@ -15,6 +15,7 @@ help:
 	@echo "  make lab03                             — ЛР 3"
 	@echo "  make lab04                             — ЛР 4"
 	@echo "  make lab05                             — ЛР 5"
+	@echo "  make lab06                             — ЛР 6"
 	@echo "  make lint                              — black и pylint"
 
 data:
@@ -36,6 +37,9 @@ lab04:
 lab05:
 	$(PYTHON) -m lab05.lab05_bst --variant $(VARIANT)
 
+lab06:
+	$(PYTHON) -m lab06.lab06_search --variant $(VARIANT)
+
 lint:
 	$(PYTHON) -m black --check .
-	PYTHONPATH=. $(PYTHON) -m pylint $(wildcard lab*/*.py)
+	PYTHONPATH=. $(PYTHON) -m pylint experiments.py $(wildcard lab*/*.py)
