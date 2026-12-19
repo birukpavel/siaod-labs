@@ -3,7 +3,8 @@
   "seed": 32,
   "base_seed": 30,
   "sets": [
-    "arrays"
+    "arrays",
+    "texts"
   ],
   "files": [
     "arrays_dups_1000.txt",
@@ -25,6 +26,9 @@
     "arrays_sorted_10000.txt",
     "arrays_sorted_100000.txt",
     "arrays_sorted_3000.txt",
-    "arrays_sorted_30000.txt"
+    "arrays_sorted_30000.txt",
+    "patterns.txt",
+    "texts_natural.txt",
+    "texts_small_alphabet.txt"
   ]
 }
