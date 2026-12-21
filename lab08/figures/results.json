@@ -1,0 +1,205 @@
+{
+  "variant": 2,
+  "seed": 32,
+  "repeats": 5,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "histograms": {
+    "Полиномиальный": {
+      "0": 6,
+      "1": 49,
+      "2": 84,
+      "3": 93,
+      "4": 92,
+      "5": 81,
+      "6": 56,
+      "7": 27,
+      "8": 13,
+      "9": 9,
+      "10": 1,
+      "11": 1
+    },
+    "Первый символ": {
+      "0": 486,
+      "63": 2,
+      "67": 2,
+      "68": 3,
+      "70": 1,
+      "71": 1,
+      "74": 3,
+      "75": 1,
+      "76": 1,
+      "80": 5,
+      "81": 1,
+      "86": 1,
+      "87": 1,
+      "89": 1,
+      "92": 2,
+      "95": 1
+    }
+  },
+  "measurements": [
+    {
+      "initial_alpha": 0.099853515625,
+      "initial_size": 409,
+      "backend": "Полиномиальный",
+      "microseconds_per_operation": {
+        "get": 0.6055720000404108,
+        "put": 1.251804688351399
+      }
+    },
+    {
+      "initial_alpha": 0.099853515625,
+      "initial_size": 409,
+      "backend": "Первый символ",
+      "microseconds_per_operation": {
+        "get": 0.38999799994599016,
+        "put": 1.0574453117584426
+      }
+    },
+    {
+      "initial_alpha": 0.099853515625,
+      "initial_size": 409,
+      "backend": "dict",
+      "microseconds_per_operation": {
+        "get": 0.03244899994570005,
+        "put": 0.06619531234264286
+      }
+    },
+    {
+      "initial_alpha": 0.25,
+      "initial_size": 1024,
+      "backend": "Полиномиальный",
+      "microseconds_per_operation": {
+        "get": 0.641115999997055,
+        "put": 1.360015625451183
+      }
+    },
+    {
+      "initial_alpha": 0.25,
+      "initial_size": 1024,
+      "backend": "Первый символ",
+      "microseconds_per_operation": {
+        "get": 0.8437710000634979,
+        "put": 1.6925468759865225
+      }
+    },
+    {
+      "initial_alpha": 0.25,
+      "initial_size": 1024,
+      "backend": "dict",
+      "microseconds_per_operation": {
+        "get": 0.031907999982649926,
+        "put": 0.07253124856276827
+      }
+    },
+    {
+      "initial_alpha": 0.5,
+      "initial_size": 2048,
+      "backend": "Полиномиальный",
+      "microseconds_per_operation": {
+        "get": 0.6163590001051489,
+        "put": 1.8549843741055838
+      }
+    },
+    {
+      "initial_alpha": 0.5,
+      "initial_size": 2048,
+      "backend": "Первый символ",
+      "microseconds_per_operation": {
+        "get": 1.3345510001272487,
+        "put": 2.9557890641740414
+      }
+    },
+    {
+      "initial_alpha": 0.5,
+      "initial_size": 2048,
+      "backend": "dict",
+      "microseconds_per_operation": {
+        "get": 0.03277900009379664,
+        "put": 0.08786718908027069
+      }
+    },
+    {
+      "initial_alpha": 0.75,
+      "initial_size": 3072,
+      "backend": "Полиномиальный",
+      "microseconds_per_operation": {
+        "get": 0.7132040000215056,
+        "put": 3.448242187786832
+      }
+    },
+    {
+      "initial_alpha": 0.75,
+      "initial_size": 3072,
+      "backend": "Первый символ",
+      "microseconds_per_operation": {
+        "get": 1.8643200000951765,
+        "put": 4.507804687747807
+      }
+    },
+    {
+      "initial_alpha": 0.75,
+      "initial_size": 3072,
+      "backend": "dict",
+      "microseconds_per_operation": {
+        "get": 0.03474299978734052,
+        "put": 0.11502343788549751
+      }
+    },
+    {
+      "initial_alpha": 1.0,
+      "initial_size": 4096,
+      "backend": "Полиномиальный",
+      "microseconds_per_operation": {
+        "get": 0.6294080001225666,
+        "put": 2.7186249997868117
+      }
+    },
+    {
+      "initial_alpha": 1.0,
+      "initial_size": 4096,
+      "backend": "Первый символ",
+      "microseconds_per_operation": {
+        "get": 2.8254569999717205,
+        "put": 6.219914062910448
+      }
+    },
+    {
+      "initial_alpha": 1.0,
+      "initial_size": 4096,
+      "backend": "dict",
+      "microseconds_per_operation": {
+        "get": 0.05229899988989928,
+        "put": 0.13042968838306024
+      }
+    },
+    {
+      "initial_alpha": 2.0,
+      "initial_size": 8192,
+      "backend": "Полиномиальный",
+      "microseconds_per_operation": {
+        "get": 0.6503399999928661,
+        "put": 3.9795937496478473
+      }
+    },
+    {
+      "initial_alpha": 2.0,
+      "initial_size": 8192,
+      "backend": "Первый символ",
+      "microseconds_per_operation": {
+        "get": 5.680538999968121,
+        "put": 15.377312500675089
+      }
+    },
+    {
+      "initial_alpha": 2.0,
+      "initial_size": 8192,
+      "backend": "dict",
+      "microseconds_per_operation": {
+        "get": 0.04065200005243241,
+        "put": 0.20491406260703116
+      }
+    }
+  ]
+}
