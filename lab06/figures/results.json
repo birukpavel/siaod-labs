@@ -1,0 +1,490 @@
+{
+  "variant": 2,
+  "seed": 32,
+  "repeats": 5,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "queries_per_series": 200,
+  "measurements": [
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 525.215,
+      "microseconds_per_query": 13.419460000250183
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 16.48,
+      "microseconds_per_query": 0.8783250007127208
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 12.82,
+      "microseconds_per_query": 0.7178350006142864
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 1000,
+      "microseconds_per_query": 26.936319999322222
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 18.76,
+      "microseconds_per_query": 0.8222899998600042
+    },
+    {
+      "distribution": "uniform",
+      "n": 1000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 6.02,
+      "microseconds_per_query": 0.3570899991700571
+    },
+    {
+      "distribution": "uniform",
+      "n": 3000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 1514.315,
+      "microseconds_per_query": 37.74884499989639
+    },
+    {
+      "distribution": "uniform",
+      "n": 3000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 20.1,
+      "microseconds_per_query": 1.7793849997360667
+    },
+    {
+      "distribution": "uniform",
+      "n": 3000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 12.36,
+      "microseconds_per_query": 0.8106250004402682
+    },
+    {
+      "distribution": "uniform",
+      "n": 3000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 3000,
+      "microseconds_per_query": 87.07097000069552
+    },
+    {
+      "distribution": "uniform",
+      "n": 3000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 22.76,
+      "microseconds_per_query": 1.1009100001047045
+    },
+    {
+      "distribution": "uniform",
+      "n": 3000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 8.18,
+      "microseconds_per_query": 0.8536350003396365
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 5047.04,
+      "microseconds_per_query": 145.0181099994552
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 23.84,
+      "microseconds_per_query": 1.441475000092396
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 14.52,
+      "microseconds_per_query": 0.802160000148433
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 10000,
+      "microseconds_per_query": 305.70411499979855
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 26.29,
+      "microseconds_per_query": 1.2048199994296738
+    },
+    {
+      "distribution": "uniform",
+      "n": 10000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 6.925,
+      "microseconds_per_query": 0.40321000028598064
+    },
+    {
+      "distribution": "uniform",
+      "n": 30000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 15304.43,
+      "microseconds_per_query": 532.8611699997055
+    },
+    {
+      "distribution": "uniform",
+      "n": 30000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 26.19,
+      "microseconds_per_query": 1.797764999764695
+    },
+    {
+      "distribution": "uniform",
+      "n": 30000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 13.56,
+      "microseconds_per_query": 0.8407699999679608
+    },
+    {
+      "distribution": "uniform",
+      "n": 30000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 30000,
+      "microseconds_per_query": 866.6722400005254
+    },
+    {
+      "distribution": "uniform",
+      "n": 30000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 28.87,
+      "microseconds_per_query": 1.3828850001118553
+    },
+    {
+      "distribution": "uniform",
+      "n": 30000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 7.285,
+      "microseconds_per_query": 0.45594000084747677
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 46229.1,
+      "microseconds_per_query": 1581.6859649999062
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 30.13,
+      "microseconds_per_query": 1.8904050000401185
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 14.34,
+      "microseconds_per_query": 0.8396649991482263
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 100000,
+      "microseconds_per_query": 3152.8397049999057
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 32.65,
+      "microseconds_per_query": 1.6092650002974551
+    },
+    {
+      "distribution": "uniform",
+      "n": 100000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 8.095,
+      "microseconds_per_query": 0.5013999998482177
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 468.08,
+      "microseconds_per_query": 10.29804500035425
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 16.07,
+      "microseconds_per_query": 0.8516249999956926
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 107.62,
+      "microseconds_per_query": 4.6211799997308844
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 1000,
+      "microseconds_per_query": 24.475610000536108
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 18.9,
+      "microseconds_per_query": 0.8742099998926278
+    },
+    {
+      "distribution": "exponential",
+      "n": 1000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 30.66,
+      "microseconds_per_query": 1.4620450008351327
+    },
+    {
+      "distribution": "exponential",
+      "n": 3000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 1559.9,
+      "microseconds_per_query": 37.537450000399986
+    },
+    {
+      "distribution": "exponential",
+      "n": 3000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 18.24,
+      "microseconds_per_query": 0.9987999999339081
+    },
+    {
+      "distribution": "exponential",
+      "n": 3000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 170.74,
+      "microseconds_per_query": 7.70405500020388
+    },
+    {
+      "distribution": "exponential",
+      "n": 3000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 3000,
+      "microseconds_per_query": 78.98210999996991
+    },
+    {
+      "distribution": "exponential",
+      "n": 3000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 22.52,
+      "microseconds_per_query": 0.9860299996944377
+    },
+    {
+      "distribution": "exponential",
+      "n": 3000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 25.04,
+      "microseconds_per_query": 1.1593850001645478
+    },
+    {
+      "distribution": "exponential",
+      "n": 10000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 4993.035,
+      "microseconds_per_query": 125.15771500034134
+    },
+    {
+      "distribution": "exponential",
+      "n": 10000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 19.19,
+      "microseconds_per_query": 1.0337499998058775
+    },
+    {
+      "distribution": "exponential",
+      "n": 10000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 240.3,
+      "microseconds_per_query": 11.1950899997737
+    },
+    {
+      "distribution": "exponential",
+      "n": 10000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 10000,
+      "microseconds_per_query": 282.1159949996854
+    },
+    {
+      "distribution": "exponential",
+      "n": 10000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 26.24,
+      "microseconds_per_query": 1.2635099994895427
+    },
+    {
+      "distribution": "exponential",
+      "n": 10000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 34.395,
+      "microseconds_per_query": 1.7608049995487818
+    },
+    {
+      "distribution": "exponential",
+      "n": 30000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 14586.54,
+      "microseconds_per_query": 427.58917500009375
+    },
+    {
+      "distribution": "exponential",
+      "n": 30000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 19.43,
+      "microseconds_per_query": 1.2643050001770462
+    },
+    {
+      "distribution": "exponential",
+      "n": 30000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 333.56,
+      "microseconds_per_query": 16.881174999525683
+    },
+    {
+      "distribution": "exponential",
+      "n": 30000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 30000,
+      "microseconds_per_query": 884.7422149995053
+    },
+    {
+      "distribution": "exponential",
+      "n": 30000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 28.87,
+      "microseconds_per_query": 1.2830899993332423
+    },
+    {
+      "distribution": "exponential",
+      "n": 30000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 44.26,
+      "microseconds_per_query": 2.4626699996588286
+    },
+    {
+      "distribution": "exponential",
+      "n": 100000,
+      "present": true,
+      "algorithm": "Линейный",
+      "comparisons": 49561.255,
+      "microseconds_per_query": 1414.8307650009428
+    },
+    {
+      "distribution": "exponential",
+      "n": 100000,
+      "present": true,
+      "algorithm": "Бинарный",
+      "comparisons": 19.49,
+      "microseconds_per_query": 1.1042700009511464
+    },
+    {
+      "distribution": "exponential",
+      "n": 100000,
+      "present": true,
+      "algorithm": "Интерполяционный",
+      "comparisons": 276.56,
+      "microseconds_per_query": 14.835234999281965
+    },
+    {
+      "distribution": "exponential",
+      "n": 100000,
+      "present": false,
+      "algorithm": "Линейный",
+      "comparisons": 100000,
+      "microseconds_per_query": 3078.275720000647
+    },
+    {
+      "distribution": "exponential",
+      "n": 100000,
+      "present": false,
+      "algorithm": "Бинарный",
+      "comparisons": 32.52,
+      "microseconds_per_query": 1.3737699998728203
+    },
+    {
+      "distribution": "exponential",
+      "n": 100000,
+      "present": false,
+      "algorithm": "Интерполяционный",
+      "comparisons": 31.52,
+      "microseconds_per_query": 1.538220000156798
+    }
+  ]
+}
